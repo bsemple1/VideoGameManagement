@@ -1,0 +1,7 @@
+***** Customers' Information *****
+Name: Bolen, Gavin, Address: 10 Sunset Avenue, Age: 18
+Games Owned: [GTA6]
+***** Game Information *****
+Title: Fortnite, Copies Available: 1, Game Rating: E
+Title: GTA6, Copies Available: 2, Game Rating: M
+Title: Madden, Copies Available: 0, Game Rating: E

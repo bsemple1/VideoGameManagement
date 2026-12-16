@@ -1,0 +1,16 @@
+***** Customers' Information *****
+Name: Bob, Adam, Address: 124 Greek Lane, Age: 12
+Games Owned: [Minecraft]
+Name: Bob, Joe, Address: 124 Greek Lane, Age: 34
+Games Owned: [Call of Duty, GTA6, Angry Birds]
+***** Game Information *****
+Title: Angry Birds, Copies Available: 6, Game Rating: E
+Title: Call of Duty, Copies Available: 2, Game Rating: M
+Title: GTA6, Copies Available: 4, Game Rating: M
+Title: Minecraft, Copies Available: 5, Game Rating: E
+Now after transfer...
+***** Customers' Information *****
+Name: Bob, Adam, Address: 124 Greek Lane, Age: 12
+Games Owned: [Minecraft, Angry Birds]
+Name: Bob, Joe, Address: 124 Greek Lane, Age: 34
+Games Owned: [Call of Duty, GTA6]

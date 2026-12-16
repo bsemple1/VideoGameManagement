@@ -1,0 +1,11 @@
+***** Customers' Information *****
+Name: Jacobs, Cole, Address: 789 Green Street, Age: 14
+Games Owned: [Minecraft]
+Name: Lucky, John, Address: 123 Main Street, Age: 25
+Games Owned: [Call of Duty]
+Name: Rogers, Sarah, Address: 456 Oak Street, Age: 30
+Games Owned: []
+***** Game Information *****
+Title: Call of Duty, Copies Available: 1, Game Rating: M
+Title: Minecraft, Copies Available: 7, Game Rating: E
+Title: Rocket League, Copies Available: 4, Game Rating: E
